@@ -1,17 +1,38 @@
-# Shreyash Prakash
-## I am just trying to be consistent here.
+<img src="./assets/profile-wave.svg" width="100%" alt="Shreyash Prakash — AI &amp; Data Science Engineer">
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/sShreyash-prakash) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/Shreyash2504) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:shreyashprakash2504@gmail.com) 
+<p align="center">
+  Bengaluru, India &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/shreyash-prakash/">LinkedIn</a> &nbsp; / &nbsp;
+  <a href="mailto:shreyashprakash2504@gmail.com">Email</a> &nbsp; / &nbsp;
+  <a href="https://x.com/Shreyash2504">X</a>
+</p>
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Shreyash-Prakash&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=Shreyash-Prakash&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Shreyash-Prakash&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+## About
 
----
-[![](https://visitcount.itsvg.in/api?id=Shreyash-Prakash&icon=0&color=0)](https://visitcount.itsvg.in)
+I build computer vision models and the software around them. My work ranges from detecting tomato leaf diseases to studying the authenticity of medical images.
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## Selected work
+
+### [MediVerify ↗](https://github.com/Shreyash-Prakash/mediverify)
+
+I compare EfficientNetB0 with a dual-input model that looks at both image pixels and frequency patterns.
+
+`PyTorch` `TensorFlow` `FastAPI` `React`
+
+### [Plant Disease Prediction ↗](https://github.com/Shreyash-Prakash/Plant-Leaf-Disease-Prediction)
+
+I led a team building a classifier to identify diseases from photos of tomato leaves.
+
+`Python` `TensorFlow` `Flask`
+
+### [Bank Management System ↗](https://github.com/Shreyash-Prakash/Bank-Management-System)
+
+A web app for managing accounts, transfers and transaction history.
+
+`PHP` `MySQL` `JavaScript`
+
+## Experience
+
+**MindMatrix** &nbsp; · &nbsp; Android Developer Intern &nbsp; · &nbsp; Mar – May 2026
+
+**Tata Steel** &nbsp; · &nbsp; IT Intern &nbsp; · &nbsp; Jul – Aug 2025
