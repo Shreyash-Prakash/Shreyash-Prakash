@@ -31,8 +31,8 @@ A browser based toolkit for working with PDFs and documents. Files are processed
 
 ## GitHub Stats
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=Shreyash-Prakash&show_icons=true&theme=dark)
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Shreyash-Prakash&layout=compact&theme=dark)
+![GitHub profile summary](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Shreyash-Prakash&theme=github_dark)
+![Languages in repositories](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Shreyash-Prakash&theme=github_dark)
 
 ## Experience
 
