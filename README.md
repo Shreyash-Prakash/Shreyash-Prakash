@@ -17,23 +17,17 @@ C++ · Java · Python · JavaScript
 
 ## Selected work
 
-### [MediVerify ↗](https://github.com/Shreyash-Prakash/mediverify)
+### [DeckSmith ↗](https://github.com/Shreyash-Prakash/DeckSmith)
 
-I compare EfficientNetB0 with a dual-input model that looks at both image pixels and frequency patterns.
+An explainable Clash Royale deck planner with recommendations, matchup analysis, and an offline fallback.
 
-`PyTorch` `TensorFlow` `FastAPI` `React`
+`Next.js` `React` `JavaScript`
 
-### [Plant Disease Prediction ↗](https://github.com/Shreyash-Prakash/Plant-Leaf-Disease-Prediction)
+### [PDFZero ↗](https://github.com/Shreyash-Prakash/PDFZero)
 
-I led a team building a classifier to identify diseases from photos of tomato leaves.
+A browser based toolkit for working with PDFs and documents. Files are processed on your device.
 
-`Python` `TensorFlow` `Flask`
-
-### [Bank Management System ↗](https://github.com/Shreyash-Prakash/Bank-Management-System)
-
-A web app for managing accounts, transfers and transaction history.
-
-`PHP` `MySQL` `JavaScript`
+`JavaScript` `PDF.js` `WebAssembly`
 
 ## Experience
 
