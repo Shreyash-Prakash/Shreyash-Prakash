@@ -1,57 +1,61 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="264" viewBox="0 0 1080 264">
-<title>Shreyash Prakash — AI &amp; Data Science Engineer</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="264" viewBox="0 0 1080 264" role="img" aria-labelledby="title desc">
+<title id="title">Shreyash Prakash — terminal style profile banner</title>
+<desc id="desc">A dark terminal inspired banner with green and amber accents.</desc>
 <defs>
-<linearGradient id="bg" x2="1" y2=".4"><stop stop-color="#e8e9ec"/><stop offset=".52" stop-color="#fafafa"/><stop offset="1" stop-color="#edeef0"/></linearGradient>
-<linearGradient id="ink"><stop stop-color="#555961" stop-opacity="0"/><stop offset=".65" stop-color="#484951" stop-opacity=".68"/><stop offset="1" stop-color="#777981" stop-opacity=".46"/></linearGradient>
-<clipPath id="frame"><rect width="1080" height="264" rx="20"/></clipPath>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop stop-color="#07110e"/>
+    <stop offset="1" stop-color="#101a18"/>
+  </linearGradient>
+  <linearGradient id="glow" x1="0" y1="0" x2="1" y2="0">
+    <stop stop-color="#34d399" stop-opacity="0"/>
+    <stop offset=".55" stop-color="#34d399" stop-opacity=".18"/>
+    <stop offset="1" stop-color="#fbbf24" stop-opacity=".08"/>
+  </linearGradient>
+  <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+    <path d="M24 0H0V24" fill="none" stroke="#9fb9aa" stroke-opacity=".055" stroke-width="1"/>
+  </pattern>
+  <clipPath id="frame"><rect width="1080" height="264" rx="20"/></clipPath>
 </defs>
 <g clip-path="url(#frame)">
-<rect width="1080" height="264" fill="url(#bg)"/>
-<g fill="none" stroke="url(#ink)" stroke-width=".9">
-<path d="M340 286 C510 180 525 180 640 212 S735 -105 910 118 S1060 263 1160 115"/>
-<path d="M340 286 C510 182 525 184 640 211 S735 -91 910 119 S1060 254 1160 115"/>
-<path d="M340 286 C510 184 525 188 640 211 S735 -76 910 119 S1060 245 1160 116"/>
-<path d="M340 286 C510 187 525 192 640 210 S735 -62 910 120 S1060 237 1160 116"/>
-<path d="M340 286 C510 189 525 196 640 209 S735 -47 910 120 S1060 228 1160 116"/>
-<path d="M340 286 C510 191 525 200 640 208 S735 -33 910 121 S1060 219 1160 117"/>
-<path d="M340 286 C510 193 525 203 640 208 S735 -19 910 121 S1060 210 1160 117"/>
-<path d="M340 286 C510 195 525 207 640 207 S735 -4 910 122 S1060 202 1160 118"/>
-<path d="M340 286 C510 198 525 211 640 206 S735 10 910 122 S1060 193 1160 118"/>
-<path d="M340 286 C510 200 525 215 640 205 S735 25 910 123 S1060 184 1160 118"/>
-<path d="M340 286 C510 202 525 219 640 205 S735 39 910 124 S1060 175 1160 119"/>
-<path d="M340 286 C510 204 525 223 640 204 S735 53 910 124 S1060 166 1160 119"/>
-<path d="M340 286 C510 206 525 227 640 203 S735 68 910 125 S1060 158 1160 119"/>
-<path d="M340 286 C510 209 525 231 640 202 S735 82 910 125 S1060 149 1160 120"/>
-<path d="M340 286 C510 211 525 235 640 202 S735 96 910 126 S1060 140 1160 120"/>
-<path d="M340 286 C510 213 525 239 640 201 S735 111 910 126 S1060 131 1160 120"/>
-<path d="M340 286 C510 215 525 242 640 200 S735 125 910 127 S1060 123 1160 121"/>
-<path d="M340 286 C510 217 525 246 640 200 S735 140 910 128 S1060 114 1160 121"/>
-<path d="M340 286 C510 220 525 250 640 199 S735 154 910 128 S1060 105 1160 122"/>
-<path d="M340 286 C510 222 525 254 640 198 S735 168 910 129 S1060 96 1160 122"/>
-<path d="M340 286 C510 224 525 258 640 197 S735 183 910 129 S1060 87 1160 122"/>
-<path d="M340 286 C510 226 525 262 640 197 S735 197 910 130 S1060 79 1160 123"/>
-<path d="M340 286 C510 228 525 266 640 196 S735 212 910 130 S1060 70 1160 123"/>
-<path d="M340 286 C510 230 525 270 640 195 S735 226 910 131 S1060 61 1160 123"/>
-<path d="M340 286 C510 233 525 274 640 194 S735 240 910 131 S1060 52 1160 124"/>
-<path d="M340 286 C510 235 525 278 640 194 S735 255 910 132 S1060 43 1160 124"/>
-<path d="M340 286 C510 237 525 281 640 193 S735 269 910 133 S1060 35 1160 125"/>
-<path d="M340 286 C510 239 525 285 640 192 S735 284 910 133 S1060 26 1160 125"/>
-<path d="M340 286 C510 241 525 289 640 192 S735 298 910 134 S1060 17 1160 125"/>
-<path d="M340 286 C510 244 525 293 640 191 S735 312 910 134 S1060 8 1160 126"/>
-<path d="M340 286 C510 246 525 297 640 190 S735 327 910 135 S1060 0 1160 126"/>
-<path d="M340 286 C510 248 525 301 640 189 S735 341 910 135 S1060 -9 1160 126"/>
-<path d="M340 286 C510 250 525 305 640 189 S735 355 910 136 S1060 -18 1160 127"/>
-<path d="M340 286 C510 252 525 309 640 188 S735 370 910 137 S1060 -27 1160 127"/>
-<path d="M340 286 C510 255 525 313 640 187 S735 384 910 137 S1060 -36 1160 127"/>
-<path d="M340 286 C510 257 525 317 640 186 S735 399 910 138 S1060 -44 1160 128"/>
-<path d="M340 286 C510 259 525 320 640 186 S735 413 910 138 S1060 -53 1160 128"/>
-<path d="M340 286 C510 261 525 324 640 185 S735 427 910 139 S1060 -62 1160 129"/>
-<path d="M340 286 C510 263 525 328 640 184 S735 442 910 139 S1060 -71 1160 129"/>
-<path d="M340 286 C510 266 525 332 640 183 S735 456 910 140 S1060 -79 1160 129"/>
-<path d="M340 286 C510 268 525 336 640 183 S735 471 910 140 S1060 -88 1160 130"/>
-<path d="M340 286 C510 270 525 340 640 182 S735 485 910 141 S1060 -97 1160 130"/>
+  <rect width="1080" height="264" fill="url(#bg)"/>
+  <rect width="1080" height="264" fill="url(#grid)"/>
+  <rect x="0" y="0" width="1080" height="264" fill="url(#glow)"/>
+  <rect x="1" y="1" width="1078" height="262" rx="19" fill="none" stroke="#7ee2b8" stroke-opacity=".24"/>
+  <path d="M700 0v264" stroke="#91a99b" stroke-opacity=".12"/>
+  <g font-family="SFMono-Regular,Consolas,'Liberation Mono',monospace">
+    <rect x="28" y="24" width="1024" height="31" rx="8" fill="#0d1915" stroke="#d2e4d8" stroke-opacity=".12"/>
+    <circle cx="47" cy="39.5" r="4" fill="#fb7185"/>
+    <circle cx="62" cy="39.5" r="4" fill="#fbbf24"/>
+    <circle cx="77" cy="39.5" r="4" fill="#34d399"/>
+    <text x="98" y="44" font-size="12" fill="#91a99b">shreyash@portfolio: ~</text>
+    <text x="1012" y="44" text-anchor="end" font-size="11" fill="#647d70">README.md</text>
+
+    <text x="42" y="96" font-size="15" fill="#34d399">$ whoami</text>
+    <text x="42" y="148" font-family="Helvetica Neue,Arial,sans-serif" font-size="42" font-weight="700" letter-spacing="-1.5" fill="#e8f5ed">Shreyash Prakash</text>
+    <text x="44" y="180" font-size="16" fill="#a6b9ad">AI &amp; Data Science Engineer</text>
+    <text x="42" y="224" font-size="13" fill="#7f9a8a">C++ <tspan fill="#4b6657">·</tspan> Java <tspan fill="#4b6657">·</tspan> Python <tspan fill="#4b6657">·</tspan> JavaScript</text>
+    <rect x="42" y="238" width="7" height="14" rx="1" fill="#34d399"/>
+    <text x="62" y="249" font-size="12" fill="#34d399">ready</text>
+  </g>
+  <g font-family="SFMono-Regular,Consolas,'Liberation Mono',monospace" opacity=".9">
+    <text x="736" y="91" font-size="12" fill="#577365">01</text>
+    <text x="767" y="91" font-size="12" fill="#34d399">const</text>
+    <text x="815" y="91" font-size="12" fill="#e6c27a">focus</text>
+    <text x="857" y="91" font-size="12" fill="#7b9184">=</text>
+    <text x="876" y="91" font-size="12" fill="#a5d6b6">"building"</text>
+    <text x="736" y="121" font-size="12" fill="#577365">02</text>
+    <text x="767" y="121" font-size="12" fill="#34d399">const</text>
+    <text x="815" y="121" font-size="12" fill="#e6c27a">interests</text>
+    <text x="884" y="121" font-size="12" fill="#7b9184">=</text>
+    <text x="903" y="121" font-size="12" fill="#a5d6b6">[AI, vision]</text>
+    <text x="736" y="151" font-size="12" fill="#577365">03</text>
+    <text x="767" y="151" font-size="12" fill="#34d399">while</text>
+    <text x="808" y="151" font-size="12" fill="#c4d2c8">(learning)</text>
+    <text x="736" y="181" font-size="12" fill="#577365">04</text>
+    <text x="767" y="181" font-size="12" fill="#a5d6b6">  make_something_useful();</text>
+  </g>
+  <path d="M738 205h274" stroke="#34d399" stroke-opacity=".2"/>
+  <path d="M738 220h42l12-13 13 23 15-18 14 8 14-27 15 31 16-14 13 10 13-17 15 8 14-3 16 12 17-21 16 12 16-8 17 11 15-6h27" fill="none" stroke="#34d399" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity=".75"/>
+  <text x="738" y="247" font-family="SFMono-Regular,Consolas,'Liberation Mono',monospace" font-size="10" fill="#638171">COMPUTER VISION  /  MACHINE LEARNING</text>
 </g>
-<g font-family="Helvetica Neue,Arial,sans-serif">
-<text x="36" y="124" font-size="62" font-weight="700" letter-spacing="-2.5" fill="#111114">Shreyash Prakash</text>
-<text x="39" y="174" font-size="33" fill="#55565c">AI &amp; Data Science Engineer</text>
-</g></g></svg>
+</svg>
