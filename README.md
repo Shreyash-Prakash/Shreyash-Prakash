@@ -11,6 +11,10 @@
 
 I build computer vision models and the software around them. My work ranges from detecting tomato leaf diseases to studying the authenticity of medical images.
 
+## Languages
+
+C++ · Java · Python · JavaScript
+
 ## Selected work
 
 ### [MediVerify ↗](https://github.com/Shreyash-Prakash/mediverify)
