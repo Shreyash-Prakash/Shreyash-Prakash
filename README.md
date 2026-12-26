@@ -29,6 +29,11 @@ A browser based toolkit for working with PDFs and documents. Files are processed
 
 `JavaScript` `PDF.js` `WebAssembly`
 
+## GitHub Stats
+
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=Shreyash-Prakash&show_icons=true&theme=dark)
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Shreyash-Prakash&layout=compact&theme=dark)
+
 ## Experience
 
 **MindMatrix** &nbsp; · &nbsp; Android Developer Intern &nbsp; · &nbsp; Mar – May 2026
